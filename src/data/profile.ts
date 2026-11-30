@@ -70,7 +70,7 @@ export const experience = [
   },
   {
     role: 'Trainee Software Engineer',
-    company: 'Eidiko Systems Integrators Pvt. Ltd.',
+    company: 'ESI Pvt. Ltd.',
     period: 'Jul 2024 — Jul 2025',
     location: 'Hyderabad, India',
     points: [
@@ -112,7 +112,7 @@ export const projects = [
   },
   {
     name: 'Karnataka Bank Ltd.',
-    context: 'UAT and production support · Eidiko',
+    context: 'UAT and production support · ESI pvt. ltd.',
     description: 'REST APIs in Java and Spring Boot for a live banking platform, with SSL configuration, API access management, eKYC integration, and production troubleshooting.',
     tags: ['java', 'spring boot', 'rest', 'ssl', 'ekyc'],
   },
